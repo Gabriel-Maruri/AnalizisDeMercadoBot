@@ -1,0 +1,23 @@
+[project]
+name = "bot-analisis-cuantitativo"
+version = "0.1.0"
+description = "Bot cuantitativo de inversion y acumulacion a mediano y largo plazo (1D/1W) con Interactive Brokers y control de riesgo 1%-5%."
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pydantic>=2.8",
+    "pydantic-settings>=2.4",
+    "ib_async>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+pythonpath = ["."]
