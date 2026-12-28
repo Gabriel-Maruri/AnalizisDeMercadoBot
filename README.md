@@ -1,4 +1,4 @@
-# Bot-de-an-lisis-de-mercado-a-mediano-y-largo-plazo.
+# Análisis de mercado con un bot.
 
 Bot cuantitativo de **inversión y acumulación a mediano y largo plazo** (`1D` y `1W`) en Python 3.11+ conectado a **Interactive Brokers** (`ib_async` vía IB Gateway), con control estricto de riesgo entre **1% y 5%** por posición y por riesgo agregado de cartera.
 
